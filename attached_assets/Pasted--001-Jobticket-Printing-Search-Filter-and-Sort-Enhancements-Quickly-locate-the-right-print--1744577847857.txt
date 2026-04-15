@@ -1,0 +1,149 @@
+"**001 · Jobticket Printing: Search, Filter, and Sort Enhancements**
+Quickly locate the right print job with powerful new tools in the Jobticket Printing view. You can now search by Print Job or Package ID, filter jobs by stock status (e.g., ready to ship), and see your latest jobs first with the new default sorting. This saves valuable time during busy production hours and ensures your team focuses on jobs that matter most.
+
+**002 · Zoom In on Print Previews for Quality Control**
+Catch mistakes before they go to print. Operators can now zoom into product images in the job view to verify logo placement, text alignment, and overall layout. This improvement reduces costly reprints and helps ensure customer satisfaction through better design accuracy.
+
+**003 · Package-Level Postbacks for Precise Tracking**
+Keep your customers updated with real-time package-specific tracking. Postbacks can now be triggered per package event—such as 'shipped', 'in transit', or 'delivered'. Especially useful for multi-package orders, this ensures accurate communication and fewer support queries.
+
+**004 · Convert PDFs to Images in Workflow Builder**
+Enhance automation and control in your workflows with a new 'PDF to Image' activity. Define the DPI and which page to convert, allowing you to customize imposition or generate thumbnails for approvals. Ideal for products requiring visual previews or PDF file processing.
+
+**005 · Access Workflows Directly from Manage Orders**
+Troubleshoot faster and manage smarter. Every order item now links to its workflow directly from the Manage Orders page. This means operators and managers can quickly verify workflow progress or address failures without digging through setup pages—reducing delays and improving uptime.
+
+**006 · Rename, Duplicate, and Delete Workflow Activities**
+Simplify workflow setup by renaming, duplicating, or deleting activities directly in the canvas. This update gives you more control and speeds up workflow iteration when building or maintaining complex configurations.
+
+**007 · Select Number of Setup Sheets in Imposition**
+Operators can now select how many setup sheets to include during the imposition step. This flexibility improves production efficiency by allowing better alignment with machine requirements and reducing unnecessary material use.
+
+**008 · Production Scanning via Mobile Devices**
+Operators can now scan print jobs and plates using mobile devices to update job status in real time. This reduces manual status updates, improves floor visibility, and helps production teams stay in sync.
+
+**009 · Batch Activity by Time or Count**
+Workflows can now release batches based on item count, scheduled time, or whichever occurs first. This is useful for teams balancing high throughput needs with timed production schedules.
+
+**010 · Mapper Activity for Value Matching**
+Use the new 'Mapper' activity to match incoming data with internal values (similar to lookups). This makes workflows more flexible, especially when dealing with data from multiple external sources.
+
+**011 · Flexible View Modes in Dispatch Overview**
+You can now switch between Print Jobs, Packages, or Order Items in Dispatch Overview. This gives operators and managers more control over how they view and act on orders—based on what’s packed, ready to ship, or still in production.
+
+**012 · Group Workflow Activities for Easier Navigation**
+Workflow Builder activities are now grouped and labeled with descriptions. This makes it faster to find what you need when creating workflows, especially as your setup grows in complexity.
+
+**013 · Production Tracker: Real-Time Visibility**
+Gain an overview of jobs in production today and upcoming days. The tracker highlights delays and shows statuses for both managers and operators—helping you stay on schedule and manage bottlenecks more effectively.
+
+**014 · Zoomable Metrics in Mobile Analytics**
+Pin and personalize key metrics in the mobile app's Analytics tab. This helps you keep track of the KPIs that matter most to your role—right from your phone.
+
+**015 · Pick & Pack Workflow Launch**
+You can now automate order fulfillment for stockable items. This includes setup in product models, job ticket generation, inventory consumption, and warehouse picking—all integrated with Procurement and Storefronts.
+
+**016 · USPS Scan Forms in Logistics**
+Generate a USPS Scan Form to consolidate all shipments into a single barcode. This speeds up drop-offs and ensures all packages are marked as accepted when USPS scans the form—improving tracking and reducing scan-related delays.
+
+**017 · Aggregated Packages for Smarter Shipping**
+Ship multiple packages for the same customer in a single shipment. This reduces shipping costs and simplifies fulfillment, especially for customers placing multiple orders a day.
+
+**018 · Multi-Package Labels Show '1 of X'**
+Shipping labels now show identifiers like '1 of 3', helping couriers handle grouped shipments correctly and reducing risk of lost packages.
+
+**019 · Direct-to-Garment Workflow for Apparel**
+The DTG workflow includes pre-treatment, barcode scanning, auto-ripping of print files, and real-time updates. This enables more structured apparel production with better quality tracking.
+
+**020 · Direct-to-Film (DTF) Workflow Now Supported**
+DTF workflows are now available with barcode scanning, laser positioning, and heat press station tracking. Designed for high-quality garment printing with precise placement.
+
+**021 · Access UTT and Ralawise Product Catalogs in Procurement**
+You can now integrate the full apparel catalogs from UTT, Ralawise, and Ralateam into your Procurement module. This makes it easier to expand your offering and fulfill apparel orders without managing separate workflows or suppliers manually.
+
+**022 · Customer-Specific Shipping Markups**
+Apply markups to shipping costs on a per-customer basis. These markups integrate automatically with connected storefronts like Shopify and Etsy, giving you control over pricing strategies while keeping your base shipping costs intact.
+
+**023 · Flexible Dispatch Overview Views**
+Choose between Print Jobs, Packages, or Order Items views in the Dispatch Overview. This flexibility lets teams see what matters most depending on the workflow—whether you're packing items or managing entire orders.
+
+**024 · Production Tracker for Visibility**
+Get a real-time overview of all production jobs, including delays and upcoming work, across multiple stations. Managers and operators each get purpose-built dashboards to keep production flowing smoothly.
+
+**025 · Pick and Pack Workflow with Procurement Integration**
+Automate the fulfillment of stock items using workflows that manage job tickets, reserve stock, and scan items into dispatch. Reduces manual steps and integrates tightly with inventory and storefronts.
+
+**026 · AI Assistant for Order Template Mapping**
+Use AI to automatically generate the template code needed to map customer order data to GelatoConnect APIs. This simplifies onboarding for customers and reduces time spent setting up integrations.
+
+**027 · Redbubble and Infigo Storefront Integrations**
+GelatoConnect now supports automated order intake from Redbubble and Infigo storefronts, including status updates and tracking. Ideal for fulfillment partners looking to scale order intake with less manual intervention.
+
+**028 · Mobile Analytics Tab with Pinned KPIs**
+Customize your mobile Analytics tab by pinning the metrics that matter most. This makes it easy to monitor performance on the go and focus only on what’s important.
+
+**029 · Order Routing for Inbound and Outbound Connections**
+Route orders to other facilities based on smart rules (like country or customer). Approve or reject incoming routes and reduce manual work by automating outsourcing.
+
+**030 · Location-Based Stock Updates via CSV**
+Update inventory levels for specific warehouse locations using a simple CSV import. Ideal for large facilities managing stock across multiple shelves or zones.
+
+**031 · New Analytics Tab in the Mobile App**
+Stay informed on the go. The new Analytics tab in the GelatoConnect mobile app gives you real-time access to data on packaging, shipping, inventory, and order flow—helping you make quick decisions from anywhere.
+
+**032 · Customizable Notifications on Mobile**
+Receive the right alerts at the right time. You can now choose which push notifications to enable in the mobile app, ensuring your team stays informed about issues without being overwhelmed.
+
+**033 · Smart Location Suggestions During Stock Updates**
+Speed up warehouse operations with location-aware suggestions when adding or moving stock. The system now recommends available storage locations, reducing errors and manual lookup.
+
+**034 · Manual Storefront Setup with Saved Products**
+Create repeatable storefronts manually using saved product templates and mappings. This allows you to test and repeat configurations easily, especially useful during customer onboarding.
+
+**035 · Order Routing Dashboard**
+Gain visibility into your outsourced print network. The Order Routing dashboard lets you monitor which orders are sent or received across PSP partners—streamlining handoffs and accountability.
+
+**036 · Scan-Based EDI Triggering for Packages**
+You can now use barcode scanning to trigger EDI events during packaging. This enables tighter integration with partners who rely on electronic data exchange for fulfillment.
+
+**037 · USPS Media Mail Support**
+Ship educational and literary materials at discounted rates using USPS Media Mail, now available in GelatoConnect Logistics.
+
+**038 · Colissimo Integration Updates**
+Improved integration with Colissimo expands label generation options and provides better shipment tracking for customers in France and surrounding regions.
+
+**039 · Automatic Aggregation of Packages Per Day**
+Optimize shipping by combining multiple orders into one package per customer per day. This reduces costs and simplifies tracking while improving the unboxing experience.
+
+**040 · Multi-Package Label Enhancements**
+Labels now display '1 of X' formatting, making it easier for both internal teams and customers to identify packages in multi-shipment orders.
+
+**041 · Apparel Workflow Support: DTG and DTF**
+Support for Direct-to-Garment (DTG) and Direct-to-Film (DTF) workflows is now available. These specialized workflows let you manage pre-treatment, film alignment, heat pressing, and printing steps in structured sequences—ideal for apparel production lines.
+
+**042 · PrintSmith Vision Invoicing Integration**
+Automatically generate invoices in PrintSmith Vision for Pressero storefront orders. This reduces manual reconciliation and speeds up billing for facilities using EFI PrintSmith.
+
+**043 · Improved Pressero Integration with Rush Tags**
+GelatoConnect now supports rush tags for Pressero storefronts and enables postbacks to update order status. This ensures better SLA management and improved storefront-to-production communication.
+
+**044 · Cloudprinter Test Mode for Safer Integration**
+You can now connect with Cloudprinter in test mode to simulate product setup and order intake before going live. This allows safer onboarding and verification without affecting production.
+
+**045 · CSV Upload for Bulk Order Intake**
+Easily upload bulk orders using a CSV template—one row per order item. Ideal for clients who send large batches of orders outside traditional storefront or API integrations.
+
+**046 · Public APIs for Stock Availability**
+Expose your real-time stock levels externally using the new public API. Perfect for syncing inventory with customer portals or custom storefronts.
+
+**047 · Editable Shipping Options in Auto Procurement**
+You can now update addresses and shipping methods before confirming automated supplier orders in Procurement. This gives teams more flexibility when handling edge cases or last-minute customer requests.
+
+**048 · Supplier Order Management: Partial Fulfillment Support**
+Suppliers can now split or cancel items within a single order, and GelatoConnect will track changes and notify customers. Improves transparency in fulfillment and reduces support load.
+
+**049 · Centralized Logistics Cost Dashboard**
+A new cost analysis view in Logistics helps you break down shipping costs by package, carrier, and service level. Useful for margin analysis and operational optimization.
+
+**050 · Auto Print Packing Slips with Labels**
+Packing slips can now be printed automatically alongside shipping labels. This improves warehouse flow and ensures the correct documentation always travels with the order.

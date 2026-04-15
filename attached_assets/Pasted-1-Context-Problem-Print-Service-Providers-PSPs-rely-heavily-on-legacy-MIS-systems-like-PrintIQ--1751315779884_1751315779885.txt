@@ -1,0 +1,119 @@
+1. Context & Problem
+Print Service Providers (PSPs) rely heavily on legacy MIS systems like PrintIQ, Print ePS, and Multipress. These systems are highly manual, fragmented, and expensive to maintain. PSPs must re-enter the same job data in multiple places, track production manually, and stitch together information from spreadsheets, emails, and disconnected software.
+
+This causes high admin and labor costs, errors, and slow turnaround times. Even PSPs who are beta customers of Gelato’s AI-Estimator still face a fundamental challenge: their MIS remains inefficient, forcing them to (1) manually copy over won jobs from AI-Estimator to MIS (2) pay for both AI-Estimator and legacy MIS.
+
+GelatoConnect MIS aims to replace legacy MIS entirely, allowing PSPs to manage quotes, orders, production, and invoicing in one platform.
+
+Note: 
+
+Business case from June-2025 for MIS development (to move beyond AI-Estimator) can be found here
+
+Video recordings from customer discovery sessions from Q4-2024 are here and contain more in-depth view of what jobs MIS' do for PSPs today and what the challenges are
+
+2. Why This Matters
+Replacing legacy MIS delivers:
+
+50% lower admin and labor costs for PSPs.
+
+New growth opportunities from faster quote/order processing and error reduction
+
+One unified platform to manage both product-based and job-based work - enabling full visibility and managing both types of work in critical steps such as scheduling.
+
+Higher ARR for Gelato, unlocking avg €60K–100K per PSP annually for MIS.
+
+Gelato has already signed €220K ARR in AI-Estimator beta deals. Delivering MIS unlocks the rest of the revenue opportunity from MIS and positions Gelato as the PSP’s single operating system.
+
+3. Goals
+Business Goals
+✅ Complete development of Phase 1 by end of September 2025.
+✅ Q3 KR: Sign 20 PSPs into the MIS beta by 20-Sept-2025, targeting go-lives starting January 2026.
+✅ Position GelatoConnect as the modern replacement for legacy MIS.
+✅ Double ARR per PSP by offering a complete operating system.
+
+User Goals
+✅ Convert estimates to orders within GelatoConnect MIS.
+✅ Track production jobs live across stations and workflow steps.
+✅ Generate invoices quickly and push data into ERPs.
+
+Non-Goals
+❌ AI-driven scheduling optimization (future phase).
+❌ Fully automated proofing workflows (future phase).
+❌ Advanced shipping capabilities for pallets or multi-address (future phase).
+
+4. Scope of Phase 1
+Phase 1 covers:
+
+Converting estimates into orders.
+
+Managing and tracking orders through production.
+
+Generating invoices and integrating with ERP/accounting systems.
+
+The goal is a minimal, sellable MIS product for small and mid-sized PSPs (EUR 1-8M).
+
+5. User Stories
+Estimate to Order
+As a sales rep, I want to convert a confirmed estimate into an order with additional details like PO number, delivery dates, and special instructions.
+
+As a user, I can customize the job-tickets layout such that it works best for my operations and customer use-cases. 
+
+As a user, I want to edit order details after creation for real-world changes.
+
+Order and Production Tracking
+As an operator, I want a clear list of job-based orders that I can track by status (separate from product-based work).
+
+As an operator, I can use workflow that works best for my job-based orders - including file receipt, prepress, proofing and production
+
+As a station operator, I want to see both my job-based and product-based orders relevant to my station, including substrates, deadlines, and any special instructions.
+
+Invoicing and ERP Integration
+As a finance user, I want to generate invoices from order data and customize the layout.
+
+As a finance user, I want invoices and order data to be automatically pushed to my ERP system, avoiding duplicate data entry.
+
+6. User Experience
+See loom here with detailed walkthrough of V0 prototype
+
+Link to prototype: https://gelatoconnect-mis.vercel.app/ 
+
+Estimate to Order
+Today, PSPs manually retype data from quotes into their MIS, creating errors and delays. GelatoConnect MIS will allow users to convert estimates to orders in one click, pre-filling key details and allowing edits as needed. Users can customize job tickets to match their specific production needs.
+
+Order Management
+Users will see job-based orders in a list and can follow the status. Key information shown includes order ID, customer, status, due dates, PO numbers, and urgency.
+
+Job Ticket
+A job ticket will automatically generate from the estimate, containing machines, processes, estimated time, and special instructions. PSPs can customize this layout to fit their workflows and customers’ needs.
+
+Production Tracking
+Operators will have station-specific views displaying their queued jobs with substrate details, urgency, and deadlines. Status updates can be performed manually or by scanning barcodes. Workflow steps like file receipt, prepress, and proofing will be manageable within the system.
+
+Artwork and Proofing
+Once an order is confirmed, customers can upload artwork via a link. Users can manage proofing either manually or semi-automatically, tracking statuses like awaiting approval, approved, or in prepress.
+
+Invoicing
+Users can generate invoices directly from orders, edit shipping costs or quantities, and produce branded PDF invoices. Phase 1 will support integrations with at least QuickBooks and one other ERP, reducing manual data entry.
+
+7. Success Metrics
+Sign 20 PSPs into the MIS beta by 20-Sept-2025.
+
+Enable conversion from estimate to order in under 60 seconds.
+
+Deliver integrations with at least 5 ERP systems by end of September.
+
+Enable finance users to generate invoices in under 5 minutes.
+
+8. Technical Considerations
+GelatoConnect MIS will extend the architecture of AI-Estimator.
+
+Data models for orders and products must align with product-based GC to support future unified reporting and scheduling.
+
+ERP integrations will use a shared export layer plus specific connectors.
+
+UI and UX must be consistent across all GelatoConnect modules.
+
+Role-based access control will separate job-based and product-based views.
+
+9. Future Phases: Phase 2 and Beyond (01 January 2026)
+Phase 2 will start after September 2025 and focus on delivering advanced MIS capabilities—including automated proofing, AI-driven scheduling, inventory management, advanced shipping, and unified analytics—to serve larger PSPs who expect a fully integrated system. These components are essential to replace legacy MIS for enterprise customers (EUR 9-60M PSPs) and unify product-based and job-based operations under GelatoConnect. Target delivery date for this is 01-Jan-2026 (TBC)

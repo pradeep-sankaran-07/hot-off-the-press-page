@@ -1,0 +1,19 @@
+# Image paths for Q2 2025 Roadmap features
+
+Next Gen Imposition Engine: /images/next-gen-imposition.png
+Workflow Builder: None
+Aggregated packages: /images/aggregated-packages.png
+Packaging alerts: None
+Real-Time Splitting: /images/split-package.png
+Machine Integrations: None
+Accounting Software: None
+GCP suppliers: None
+Cost Management Tools: None
+Self-Serve Carrier: None
+Cost Optimisation: None
+Connectors Interface: /images/connectors-interface.png
+Gelato Headquarters: /images/gelato-hq.png
+AI-Estimator: /images/ai-estimator.png
+Apparel Dispatch: None
+Self Serve DTG: None
+Just in Time Apparel: None

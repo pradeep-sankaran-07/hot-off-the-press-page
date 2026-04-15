@@ -1,0 +1,29 @@
+
+1. AI-powered MIS system
+
+Description: Go beyond traditional print management with an AI-driven MIS fully integrated into GelatoConnect. Leverage predictive analytics for smarter scheduling, AI-automated costing for enhanced profitability, and intelligent operational insights derived from your end-to-end workflow data within the Gelato network.
+Key Benefits:
+Optimize resource allocation and scheduling with predictive AI insights.
+Improve profitability through automated, data-driven costing and quoting suggestions.
+Unlock deeper operational intelligence across your entire production process via a single platform.
+2. Direct mail, packaging & labels
+
+Description: Expand your product portfolio easily through GelatoConnect. This feature will enable seamless integration of workflows and provide access to specialized production capabilities for high-demand direct mail campaigns, diverse custom packaging solutions, and label printing, all managed within the platform.
+Key Benefits:
+Tap into new, high-growth print markets (direct mail, advanced packaging, labels).
+Offer a wider, more comprehensive range of products to your customers.
+Leverage the Gelato network to efficiently source specialized production capabilities.
+3. End-to-End CO2 tracking
+
+Description: Meet growing sustainability demands with integrated CO2 tracking. This tool will automatically calculate and report the estimated carbon footprint of orders fulfilled through GelatoConnect, leveraging data from material sourcing, localized production, and optimized logistics for transparent environmental impact assessment.
+Key Benefits:
+Provide verifiable CO2 emissions data per order for sustainability reporting.
+Enhance brand trust and meet eco-conscious customer expectations.
+Identify key opportunities for further environmental impact reduction in your value chain.
+4. Machine connectivity & insights
+
+Description: Achieve unparalleled shop floor visibility with enhanced machine connectivity. Integrate deeper with a wider range of production equipment for richer real-time performance data, predictive maintenance alerts, and actionable operational insights delivered directly through GelatoConnect, optimizing uptime and throughput.
+Key Benefits:
+Maximize equipment effectiveness (OEE) with granular, real-time performance monitoring.
+Reduce costly machine downtime through AI-driven predictive maintenance alerts.
+Gain actionable shop floor insights for continuous improvement and efficiency gains.

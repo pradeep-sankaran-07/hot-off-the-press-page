@@ -1,0 +1,87 @@
+Feature 1 - Customer Logos:	None - dont show any customer logo here
+Feature 2 Title:	Pick and pack stock items
+Feature 2 Image:	https://drive.google.com/uc?export=view&id=1h32OEoJDFrwJGHAljqtJPAKeyILYOF21
+Feature 2 Description:	This feature enables seamless fulfillment of both printed and stocked items through tight integrations between GelatoConnect Procurement and Logistics. It automates fulfillment workflows for stocked products, reducing errors and accelerating dispatch. Fully integrated with GelatoConnect’s inventory system, it automatically consumes and replenishes inventory, while also supporting pick list generation, barcode scanning, and shipping label automation.
+Feature 2 - How to use it:	"1. Set up a product in Product Models
+2. Create a workflow
+• Select Generate Job Ticket under Imposition
+• Select Stock Reserve under Stock
+3. Add products to inventory from your catalog
+4. Orders appear in Dispatch overview and job tickets are sent to customer FTP
+5. Operators use job tickets to pick and scan items for packing
+6. Inventory is automatically consumed in your inventory system and web-to-print storefronts when items are fulfilled
+
+Help article link to learn more (requires login as a customer): https://connect-support.gelato.com/en/articles/10599513-how-to-fulfill-stock-items-pick-and-pack"
+Feature 2 - Customer Logos:	https://www.tidymerch.com/wp-content/uploads/2024/03/tidy-merch-6.png, https://exakta.se/hs-fs/hubfs/exakta%20-%20horizontal-1.png?width=1386&height=290&name=exakta%20-%20horizontal-1.png
+Feature 3 Title:	Production Status tracker
+Feature 3 Image:	https://drive.google.com/uc?export=view&id=1TFCd2wBdiSAMl5RR36L8KmX9XxQm4ZG7
+Feature 3 Description:	Real-time production tracking provides full visibility into every print job from initiation through dispatch. Operators can scan and update job statuses directly from mobile devices, giving production managers immediate insight into the status of jobs across the facility and enabling faster intervention when needed.
+Feature 3 - How to use it:	"1. When an order is received, it appears in the Production Status Tracker.
+2. Operators scan a barcode or job ID using mobile devices.
+3. The system sends real-time alerts if a job requires attention.
+4. Managers view all progress on a centralized dashboard.
+
+Help article link to learn more (requires login as a customer): https://connect-support.gelato.com/en/articles/10456508-monitor-production-status-to-handle-exceptions-and-make-data-driven-decisions-with-gelatoconnect-workflow#h_9a7b690634"
+Feature 3 - Customer Logos:	https://www.hudsonprinting.com/wp-content/uploads/2022/05/hudson-logo.png, https://www.bennettgraphics.com/wp-content/uploads/2015/07/bennett-graphic-logo.png
+Feature 4 Title:	Storefront integrations to rapidly onboard new customers or add sales channels
+Feature 4 Image:	https://drive.google.com/uc?export=view&id=1fY3t5G8066cimM2GaAPo0JSsEnFmduDU
+Feature 4 Description:	Customers’ storefronts—including Infigo, Pressero, Shopify, Etsy, and others—can be seamlessly integrated with GelatoConnect to receive orders directly and send status updates back. This reduces the time and effort typically required to connect growth channels. New customers using these storefronts can now be onboarded quickly and efficiently without engineering effort.
+Feature 4 - How to use it:	"1. When you create a customer, you can now activate storefronts for them.
+2. Then your customer or you can use the storefronts interface to integrate web-to-print storefronts without the need for engineering/coding.
+3. Once integrated, the orders will come into your GelatoConnect and GelatoConnect will send updates on the order directly to such stores
+
+Help article link to learn more (requires login as a customer): https://connect-support.gelato.com/en/articles/10455398-gelatoconnect-workflow-onboarding-guide-full#h_cc8051d6e6"
+Feature 4 - Customer Logos:	https://www.printpost.co.uk/wp-content/themes/printpost_theme/images/logo-main.png, https://www.oschatz.de/img/OVM_logo2020_02@2x.png
+Feature 5 Title:	Ready-to-go customer integrations
+Feature 5 Image:	https://drive.google.com/uc?export=view&id=1Cl79TpSv66OnfGN0sFMY9uPcpfKxFJ0l
+Feature 5 Description:	Major print brands are now pre-integrated within GelatoConnect, allowing PSPs to enable and fulfill orders for these brands with minimal setup. For example, the Cloudprinter integration includes access to 100k+ products and preset workflows—eliminating the need for manual configuration. This simplifies brand partnerships and opens up new business opportunities as more brands and PSPs join the platform.
+Feature 5 - How to use it:	"1. Set up the API from preset (no custom code)
+2. Go to product models and select Add from customer. Select the customer (e.g., Cloudprinter)
+3. Set up your workflows
+4. Orders are ready to be processed.
+
+Help article link to learn more (requires login as a customer): https://connect-support.gelato.com/en/articles/10442303-integrating-gelatoconnect-with-cloudprinter"
+Feature 5 - Customer Logos:	https://quantumgroup.com/hs-fs/hubfs/QG-Logo-Rev.png?width=450&height=156&name=QG-Logo-Rev.png
+Feature 6 Title:	Order routing
+Feature 6 Image:	https://drive.google.com/uc?export=view&id=1VMZy-6ptE1r2NukQiwg_KelNcDm8Mhtf
+Feature 6 Description:	Order routing allows PSPs to easily send or receive jobs from other GelatoConnect-enabled facilities. This capability supports geographic expansion and capacity balancing by enabling PSPs to route jobs across borders or facilities. With automated product creation, rules-based routing, and dashboard tracking, it simplifies network-wide fulfillment for GelatoConnect partners.
+Feature 6 - How to use it:	"1. Identify customer opportunities and connect with other PSPs you want to send or receive orders from. At this stage also discuss how you will deal with this commercially
+2. Create a connection within new Order Routing feature of GelatoConnect with the relevant PSPs.
+3. Set up the rules under which orders should be sent to the other printers
+4. Orders are then automatically routed and you can track what was routed where in your GelatoConnect dashboards
+This feature is currently in beta - please contact us for access"
+Feature 6 - Customer Logos:	https://espcolour.co.uk/wp-content/themes/esp/assets/img/core/esp-colour.svg, https://www.printpost.co.uk/wp-content/themes/printpost_theme/images/logo-main.png
+Feature 7 Title:	Customer Shipping Markups
+Feature 7 Image:	https://drive.google.com/uc?export=view&id=1wHbHsOt_wCwM-gcBmDtraxMR9qvLV5ly
+Feature 7 Description:	Shipping can now be a big revenue driver for you and we have made this easier to set up and maximise in GelatoConnect. You can now set customer-specific shipping markups and monitor profits in real time—such markups will then be applied on top of your preferential GelatoConnect logistics shipping rates. This feature integrates with Shopify, Etsy, and Pressero such that the marked-up shipping prices are directly integrated with such storefronts for seamless invoicing and checkout experience for customers.
+Feature 7 - How to use it:	"1. Go to the Logistics tab.
+2. Define markup rules.
+3. Assign them to customers.
+4. Monitor margin in real time and invoice seamlessly
+
+Help article link to learn more (requires login as a customer): https://connect-support.gelato.com/en/articles/11027939-customer-shipping-markups-in-gelato-connect-logistics"
+Feature 7 - Customer Logos:	https://gsbdigital.com/wp-content/uploads/2018/06/GSB_DigitalLogo-2015-300x44.png
+Feature 8 Title:	Ready-to-go templates for shipping
+Feature 8 Image:	https://drive.google.com/uc?export=view&id=1gX35WtMv6PILk7otvQxMf4pOwiB4Ake9
+Feature 8 Description:	Templates can be configured in GelatoConnect Logistics for packages, address books, and customer notifications. These reusable settings streamline the shipping process by enabling rapid dispatch of orders and automated communication with customers based on real-time shipping statuses.
+Feature 8 - How to use it:	"1. Go to the Logistics tab.
+2. Use the Saved Packages, Address Book and Notifications sub-menu items to define this. Instructions are included in these pages.
+3. Your operators can then use saved packages and address books to speed up shipping.
+4. Your customers will get automated notifications based on your setup
+
+Help article link to learn more (requires login as a customer): https://connect-support.gelato.com/en/articles/10532176-gelatoconnect-logistics-onboarding-guide-full#h_c6183941c5"
+Feature 8 - Customer Logos:	None - dont show any customer logo here
+Feature 9 Title:	Executive dashboard and notifications on mobile app
+Feature 9 Image:	https://drive.google.com/uc?export=view&id=1oNqQgoz64M8a6WDmuUvQVkB4E9sFKL1K
+Feature 9 Description:	The executive dashboard, available in the GelatoConnect mobile app, gives leaders full operational visibility—whether they are CEOs, production managers, or department heads. It provides real-time data on print volumes, issues, and shipping status. Custom push notifications can be configured to alert users about urgent matters like production delays or inventory outages.
+Feature 9 - How to use it:	"1. Open the GelatoConnect mobile app.
+2. Tap the Analytics tab to view live performance data.
+3. Set up custom alerts for volume drops, urgent jobs, or inventory outages.
+
+Help article link to learn more (requires login as a customer): https://connect-support.gelato.com/en/articles/10455398-gelatoconnect-workflow-onboarding-guide-full#h_79d5c80f85"
+Feature 9 - Customer Logos:	None - dont show any customer logo here
+Feature 10 Title:	Order intake analytics
+Feature 10 Image:	https://drive.google.com/uc?export=view&id=1_L68KMLCFCJbVvWSlMIGkbp3RBJF5_x8
+Feature 10 Description:	Order Intake Analytics provides comprehensive visibility into order flow, empowering data-driven decisions across customers, products, and geographies. The dashboard includes filters for customer, product category, and time range, and highlights metrics like order volume, delays, and fulfillment issues. Real-time alerts, SLA tracking, and an ‘Issues Needing Attention’ queue help teams resolve problems proactively and continuously improve service levels.
+Feature 10 - How to use it:	"Start with Complete Visibility: All your orders from all your customers automatically flow into the Order Intake Analytics Dashboard—this is your real-time command center for monitoring order activity.
+

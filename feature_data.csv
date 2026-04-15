@@ -1,0 +1,64 @@
+Title,Description,Benefits
+"Connectors Interface for Order Intake","Managing multiple order intake methods doesn't need to be complex. With GelatoConnect's Connectors Interface, PSPs can easily view, compare, and configure the optimal order ingestion methods for their business and customers - all in one place.","• Standardize connections across multiple systems
+• Simplify onboarding of new customers
+• Reduce integration development time"
+"Gelato Headquarters (HQ)","Gelato Headquarters (HQ) is a powerful command center for brands that transforms how you manage your global print network. Monitor real-time dispatch performance metrics, track order statuses from creation to delivery, and instantly resolve customer service issues.","• Complete network visibility across all printers
+• Real-time performance metrics and alerts
+• Centralized order management interface"
+"Self Serve DTG Integration for Brother, Kornit, Aeoon Machines","A self-service setup flow that allows PSPs to connect Brother, Kornit, and Aeoon DTG machines directly to GelatoConnect. No engineering needed — partners can configure machines, validate settings, and begin fulfilling DTG orders in hours.","• Support for all major DTG machine brands
+• No development or engineering required
+• Go live in hours instead of weeks"
+"Apparel DTF Workflow","Specialized workflow for Direct-to-Film printing processes optimized for apparel production. The system guides users through the specific requirements of DTF printing.","• Streamlined DTF production workflow
+• Optimized for apparel-specific requirements
+• Seamless integration with existing operations"
+"Just in Time Apparel Workflow","Our Just-in-Time (JIT) Apparel Workflow is designed to streamline procurement and production of JIT SKUs across all fulfillment partners. By improving SKU visibility, procurement tracking, and fulfillment coordination, PSPs can confidently handle JIT orders.","• Eliminate delays from missing stock information
+• Improve coordination between procurement and production
+• Reduce manual intervention in JIT processes"
+"Cost Optimisation per Package (GCL)","Let Gelato's improved smart cost algorithm automatically choose the most cost-efficient shipping option for every package you send. It reviews your specific needs in real time and makes intelligent routing decisions — so you save money without lifting a finger.","• Lower shipping costs automatically
+• Eliminate manual carrier selection
+• Improve margins while maintaining service levels"
+"Next Gen Imposition Engine","Our revolutionary Next Gen Imposition Engine combines intelligent automation with unmatched flexibility to streamline your print production workflow. With AI-powered template generation and live PDF previews, you'll eliminate costly errors while significantly reducing setup time.","• Reduce plate preparation time by up to 70%
+• Eliminate costly errors with AI-powered templates
+• Support for all popular products and machines"
+"Workflow Builder","Workflow Builder is the engine behind true production agility. Built within Gelato Connect's Workflow Module, this intelligent tool gives you complete control over how every order is produced—automatically, accurately, and at scale.","• Create automated production flows visually
+• Reduce errors with enforced preflight checks
+• Scale production without adding staff"
+"Aggregated packages","The Aggregated Packages feature lets you group multiple smaller packages into a single, larger shipment—reducing the number of individual shipments you need to send. This helps you lower shipping costs, streamline logistics, and simplify your daily operations.","• Reduce shipping costs by consolidating packages
+• Decrease packaging material usage
+• Maintain accurate packing documentation"
+"Real-Time Splitting and Partial Shipments","The Manual Package Splitting feature gives you the flexibility to handle real-world packaging exceptions that automation can't predict. You can manually split packages, create extra shipping labels, and ensure packing slips reflect exactly what's being shipped.","• Handle complex shipping scenarios flexibly
+• Ship partial orders when needed
+• Create accurate documentation automatically"
+"AI-Estimator","AI-Estimator is a smart estimation engine designed to instantly generate accurate job quotes using AI and historical production data. Just enter job details, and the AI fills in missing info, compares production options, and suggests optimized pricing.","• Reduce quote creation time by 80%
+• Increase quote accuracy with AI recommendations
+• Improve win rates with optimized pricing"
+"End-to-End Cost Management Tools (GCL)","Take full control of your shipping costs with flexible markup tools, detailed cost reporting, and clear visibility into your negotiated rate cards with Gelato. You can set custom pricing rules for your own operations or your customers.","• Turn shipping into a revenue opportunity
+• Gain clear visibility into logistics spend
+• Eliminate invoice discrepancies"
+"Self-Serve Carrier Setup Tools (GCL)","Use your own carrier accounts, upload your credentials directly, and control which carriers are available to you and your customers — all from one place. GCL will make it simple and fully self-serve.","• Use preferred carrier accounts
+• Manage carrier access permissions
+• Self-serve onboarding without IT support"
+"Packaging checks configuration with previews","Packaging Alerts let you set up packaging checks through a flexible, easy-to-use interface—no engineering help needed. You can create, enable, or adjust checks based on product, customer, shipping method, and more.","• Create customized quality control gates
+• Preview packaging alerts before activating
+• Configure without engineering support"
+"Machine Integrations for Paper Stock Consumption","The machine integration feature enables automatic tracking and deduction of paper stock by capturing real-time consumption data directly from production machines. It listens to machine job events and updates inventory levels accordingly.","• Eliminate manual stock updates
+• Increase inventory accuracy
+• Prevent stockouts with real-time data"
+"Accounting Software Integrations","Accounting integration enables seamless synchronization between procurement workflows and external accounting systems. When a purchase order is created or an invoice is uploaded, the corresponding records are automatically generated in connected accounting software.","• Eliminate double data entry
+• Reduce accounting errors
+• Accelerate month-end close processes"
+"Accelerate availability of integrations with GCP suppliers","GCP is expanding its supplier network by integrating directly with top-tier apparel suppliers across Europe and the USA. This provides access to a diverse catalog of blank garments from multiple high-quality sources.","• Access premium apparel suppliers
+• View real-time stock availability
+• Automate replenishment processes"
+"AI-powered MIS system","Go beyond traditional print management with an AI-driven MIS fully integrated into GelatoConnect. Leverage predictive analytics for smarter scheduling, AI-automated costing for enhanced profitability, and intelligent operational insights derived from your end-to-end workflow data within the Gelato network.","• Optimize resource allocation and scheduling with predictive AI insights
+• Improve profitability through automated, data-driven costing
+• Unlock deeper operational intelligence across your production process"
+"Direct mail, packaging & labels","Expand your product portfolio easily through GelatoConnect. This feature will enable seamless integration of workflows and provide access to specialized production capabilities for high-demand direct mail campaigns, diverse custom packaging solutions, and label printing, all managed within the platform.","• Tap into new, high-growth print markets
+• Offer a wider range of products to your customers
+• Leverage the Gelato network for specialized production capabilities"
+"End-to-End CO2 tracking","Meet growing sustainability demands with integrated CO2 tracking. This tool will automatically calculate and report the estimated carbon footprint of orders fulfilled through GelatoConnect, leveraging data from material sourcing, localized production, and optimized logistics for transparent environmental impact assessment.","• Provide verifiable CO2 emissions data per order for reporting
+• Enhance brand trust and meet eco-conscious customer expectations
+• Identify opportunities for environmental impact reduction"
+"Machine connectivity & insights","Achieve unparalleled shop floor visibility with enhanced machine connectivity. Integrate deeper with a wider range of production equipment for richer real-time performance data, predictive maintenance alerts, and actionable operational insights delivered directly through GelatoConnect, optimizing uptime and throughput.","• Maximize equipment effectiveness with real-time performance monitoring
+• Reduce costly machine downtime through AI-driven maintenance alerts
+• Gain actionable shop floor insights for continuous improvement"

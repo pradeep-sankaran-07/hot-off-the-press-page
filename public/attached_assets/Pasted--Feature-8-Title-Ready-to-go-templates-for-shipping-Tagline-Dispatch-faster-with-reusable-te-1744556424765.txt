@@ -1,0 +1,208 @@
+🟦 Feature 8  
+Title: Ready-to-go templates for shipping  
+Tagline: Dispatch faster with reusable templates  
+Description:  
+Templates can be configured in GelatoConnect Logistics for packages, address books, and customer notifications. These reusable settings streamline the shipping process by enabling rapid dispatch of orders and automated communication with customers based on real-time shipping statuses.
+
+Image: https://drive.google.com/uc?export=view&id=1gX35WtMv6PILk7otvQxMf4pOwiB4Ake9  
+How to use it:  
+1. Go to the Logistics tab.  
+2. Use the Saved Packages, Address Book and Notifications sub-menu items to define this. Instructions are included in these pages.  
+3. Your operators can then use saved packages and address books to speed up shipping.  
+4. Your customers will get automated notifications based on your setup  
+Help article: https://connect-support.gelato.com/en/articles/10532176-gelatoconnect-logistics-onboarding-guide-full#h_c6183941c5  
+Customer logos: None
+
+---
+
+🟦 Feature 9  
+Title: Executive dashboard and notifications on mobile app  
+Tagline: Stay in control from anywhere  
+Description:  
+The executive dashboard, available in the GelatoConnect mobile app, gives leaders full operational visibility—whether they are CEOs, production managers, or department heads. It provides real-time data on print volumes, issues, and shipping status. Custom push notifications can be configured to alert users about urgent matters like production delays or inventory outages.
+
+Image: https://drive.google.com/uc?export=view&id=1oNqQgoz64M8a6WDmuUvQVkB4E9sFKL1K  
+How to use it:  
+1. Open the GelatoConnect mobile app.  
+2. Tap the Analytics tab to view live performance data.  
+3. Set up custom alerts for volume drops, urgent jobs, or inventory outages.  
+Help article: https://connect-support.gelato.com/en/articles/10455398-gelatoconnect-workflow-onboarding-guide-full#h_79d5c80f85  
+Customer logos: None
+
+---
+
+🟦 Feature 10  
+Title: Order intake analytics  
+Tagline: Identify bottlenecks and fix them fast  
+Description:  
+Order Intake Analytics provides comprehensive visibility into order flow, empowering data-driven decisions across customers, products, and geographies. The dashboard includes filters for customer, product category, and time range, and highlights metrics like order volume, delays, and fulfillment issues. Real-time alerts, SLA tracking, and an ‘Issues Needing Attention’ queue help teams resolve problems proactively and continuously improve service levels.
+
+Image: https://drive.google.com/uc?export=view&id=1_L68KMLCFCJbVvWSlMIGkbp3RBJF5_x8  
+How to use it:  
+1. Start with Complete Visibility: All your orders from all your customers automatically flow into the Order Intake Analytics Dashboard—this is your real-time command center for monitoring order activity.  
+2. Review Key Metrics: Begin by checking high-level metrics like Total Orders, Passed Orders, Delayed Orders, and Issues Needing Attention.  
+3. Resolve Bottlenecks: Use the “Issues Needing Attention” section to address active problems across requests, orders, postbacks, and print jobs.  
+4. Track Trends: Explore the “Order Analytics” and “Order Status Distribution” charts to identify volume spikes or fulfillment slowdowns.  
+5. Drill Down by Segment: Apply filters by customer, product category, or date range.  
+6. Monitor SLA Performance: Use the SLA summaries to ensure you're meeting delivery timelines. Segment performance by customer or product type to proactively address any underperformance.  
+Help article: https://connect-support.gelato.com/en/articles/10346157-new-order-intake-analytics-and-error-management-dashboard  
+Customer logos:  
+- https://espcolour.co.uk/wp-content/themes/esp/assets/img/core/esp-colour.svg  
+- https://www.bennettgraphics.com/wp-content/uploads/2015/07/bennett-graphic-logo.png
+
+---
+
+🟪 Section Title: More Ways to Win  
+Collapsed by default, this section expands to reveal performance upgrades, UX polish, and smaller releases. It should be styled like the "Developer" section in Shopify Editions.
+
+Once expanded, display the full content below in a vertically stacked rich-text layout with markdown-style titles for each line item:
+
+**001 · Jobticket Printing: Search, Filter, and Sort Enhancements**  
+Quickly locate the right print job with powerful new tools in the Jobticket Printing view. You can now search by Print Job or Package ID, filter jobs by stock status (e.g., ready to ship), and see your latest jobs first with the new default sorting.  
+
+**002 · Zoom In on Print Previews for Quality Control**  
+Operators can now zoom into product images in the job view to verify logo placement, text alignment, and overall layout—reducing costly reprints.  
+
+**003 · Package-Level Postbacks for Precise Tracking**  
+Postbacks can now be triggered per package event such as 'shipped', 'in transit', or 'delivered'—especially useful for multi-package orders.  
+
+**004 · Convert PDFs to Images in Workflow Builder**  
+Define the DPI and page to convert. Useful for generating thumbnails or controlling imposition.  
+
+**005 · Access Workflows Directly from Manage Orders**  
+Every order item now links to its workflow. Helps troubleshoot or verify progress quickly.  
+
+**006 · Rename, Duplicate, and Delete Workflow Activities**  
+Gives more flexibility during setup and maintenance of complex workflows.  
+
+**007 · Select Number of Setup Sheets in Imposition**  
+Control setup sheet quantities per workflow — align to machine needs, reduce waste.  
+
+**008 · Production Scanning via Mobile Devices**  
+Operators can now scan print jobs and plates using mobile devices to update job status in real time.  
+
+**009 · Batch Activity by Time or Count**  
+Workflows can now release batches based on item count, scheduled time, or whichever occurs first.  
+
+**010 · Mapper Activity for Value Matching**  
+Use the new 'Mapper' activity to match incoming data with internal values—like lookups.  
+
+**011 · Flexible View Modes in Dispatch Overview**  
+Switch between Print Jobs, Packages, or Order Items to control how you monitor orders.  
+
+**012 · Group Workflow Activities for Easier Navigation**  
+Grouped, labeled activities help manage complex workflows more efficiently.  
+
+**013 · Production Tracker: Real-Time Visibility**  
+See today’s jobs and upcoming work. Get alerts and avoid delays.  
+
+**014 · Zoomable Metrics in Mobile Analytics**  
+Pin KPIs in the mobile app to track what matters to you.  
+
+**015 · Pick & Pack Workflow Launch**  
+Stock item fulfillment now fully automated with job ticket, stock reservation, and inventory sync.  
+
+**016 · USPS Scan Forms in Logistics**  
+Generate a single barcode for all USPS packages. Improves tracking and acceptance.  
+
+**017 · Aggregated Packages for Smarter Shipping**  
+Group packages per customer for single shipment. Cuts cost and improves delivery.  
+
+**018 · Multi-Package Labels Show '1 of X'**  
+Labeling now includes “1 of X” for easier identification and fewer errors.  
+
+**019 · Direct-to-Garment Workflow for Apparel**  
+Supports pre-treatment, auto-ripping, barcode scanning, and mobile status updates.  
+
+**020 · Direct-to-Film (DTF) Workflow Now Supported**  
+DTF workflows now include barcode scanning, laser positioning, and press station tracking.  
+
+**021 · Access UTT and Ralawise Product Catalogs in Procurement**  
+Expand apparel offerings with direct catalog access from major suppliers.  
+
+**022 · Customer-Specific Shipping Markups**  
+Assign markup rules per customer; integrates with Shopify, Etsy, etc.  
+
+**023 · Flexible Dispatch Overview Views**  
+Choose how to monitor: by print job, order item, or package.  
+
+**024 · Production Tracker for Visibility**  
+Track production across stations — managers and operators get their own views.  
+
+**025 · Pick and Pack Workflow with Procurement Integration**  
+Stock workflows tied to job tickets and inventory updates.  
+
+**026 · AI Assistant for Order Template Mapping**  
+Auto-generate code to map customer order data to GelatoConnect APIs.  
+
+**027 · Redbubble and Infigo Storefront Integrations**  
+Orders flow in automatically from Redbubble and Infigo storefronts.  
+
+**028 · Mobile Analytics Tab with Pinned KPIs**  
+Customize your Analytics tab in the app to follow your key metrics.  
+
+**029 · Order Routing for Inbound and Outbound Connections**  
+Auto-send and auto-accept orders using smart routing rules.  
+
+**030 · Location-Based Stock Updates via CSV**  
+Bulk update inventory across specific warehouse locations.  
+
+**031 · New Analytics Tab in the Mobile App**  
+Get full visibility into packaging, shipping, and order flow — from your phone.  
+
+**032 · Customizable Notifications on Mobile**  
+Choose what push alerts to receive so you're never overwhelmed.  
+
+**033 · Smart Location Suggestions During Stock Updates**  
+Get auto-suggestions for available storage locations during updates.  
+
+**034 · Manual Storefront Setup with Saved Products**  
+Create storefronts manually with reusable templates.  
+
+**035 · Order Routing Dashboard**  
+See what orders were sent or received via routing.  
+
+**036 · Scan-Based EDI Triggering for Packages**  
+Trigger EDI events using barcodes — useful for partners.  
+
+**037 · USPS Media Mail Support**  
+Send educational materials at discounted USPS rates.  
+
+**038 · Colissimo Integration Updates**  
+New options for label generation and tracking in France.  
+
+**039 · Automatic Aggregation of Packages Per Day**  
+Group multiple orders into one package per customer per day.  
+
+**040 · Multi-Package Label Enhancements**  
+Each package now marked “1 of X”, improving tracking and sorting.  
+
+**041 · Apparel Workflow Support: DTG and DTF**  
+Structured steps for barcode scanning, heat pressing, printing, and approvals.  
+
+**042 · PrintSmith Vision Invoicing Integration**  
+Auto-generate invoices for Pressero orders in PrintSmith Vision.  
+
+**043 · Improved Pressero Integration with Rush Tags**  
+Add rush tags and postbacks to keep customers informed.  
+
+**044 · Cloudprinter Test Mode for Safer Integration**  
+Try Cloudprinter integration before going live — no production impact.  
+
+**045 · CSV Upload for Bulk Order Intake**  
+Upload large volumes of orders via CSV — one row per item.  
+
+**046 · Public APIs for Stock Availability**  
+Expose stock levels externally using new API.  
+
+**047 · Editable Shipping Options in Auto Procurement**  
+Update addresses and methods before confirming automated orders.  
+
+**048 · Supplier Order Management: Partial Fulfillment Support**  
+Suppliers can split or cancel items — tracked and updated in real time.  
+
+**049 · Centralized Logistics Cost Dashboard**  
+Break down logistics spend by package, carrier, and service level.  
+
+**050 · Auto Print Packing Slips with Labels**  
+Print slips automatically with labels — ensures correct docs are shipped.

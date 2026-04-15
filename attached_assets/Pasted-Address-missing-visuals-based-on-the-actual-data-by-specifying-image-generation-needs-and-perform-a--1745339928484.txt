@@ -1,0 +1,46 @@
+Address missing visuals based on the actual data by specifying image generation needs and perform a final review and refinement of the entire page content.
+
+Instructions:
+
+Identify Missing Images: Review the feature sections created in Prompt 2. Check which features lack an <img> tag because no image file/URL was specified in the input data or it was marked as 'still WIP'.
+
+Specify Image Requirements:
+Based on the data you provided, the following features currently lack associated images:
+
+Workflow Builder:
+Suggested Image Concept: A visual representation of a workflow automation tool. Could show interconnected nodes, decision points, and icons representing steps like 'Preflight', 'Batching', 'Procurement', 'Logistics'. Clean, modern, slightly abstract UI style.
+Packaging alerts configuration with previews:
+Suggested Image Concept: Mockup of a UI showing configuration options for packaging alerts. Could include toggles, dropdowns for rules (product, customer), and a preview area showing how an alert might appear. Focus on flexibility and control.
+Machine Integrations for Paper Stock Consumption:
+Suggested Image Concept: An illustration showing data flowing from a printing machine icon to an inventory/stock level icon or graph within the GelatoConnect interface. Emphasize automation and real-time updates.
+Accounting Software Integrations:
+Suggested Image Concept: Icons representing GelatoConnect Procurement (GCP) connected via arrows/APIs to logos of common accounting software (e.g., QuickBooks, Xero - use generic icons if specific logos aren't allowed). Highlight seamless data flow for POs/invoices.
+Accelerate availability of integrations with GCP suppliers:
+Suggested Image Concept: A graphic showing the GelatoConnect platform connected to various supplier logos (use generic apparel/textile icons or abstract supplier icons). Include icons representing real-time stock, order tracking, and a diverse catalog.
+End-to-End Cost Management Tools (GCL):
+Suggested Image Concept: A dashboard UI mockup displaying shipping cost reports, markup settings, and rate card information. Use charts and clear data points to convey control and visibility.
+Self-Serve Carrier Setup Tools (GCL):
+Suggested Image Concept: A UI screen showing a list of carrier logos with options to enable/disable, add credentials, and manage access. Focus on simplicity and self-service.
+Cost Optimisation per Package (GCL):
+Suggested Image Concept: An abstract graphic showing multiple shipping options (represented by different paths/costs) with an algorithm/AI icon intelligently selecting the cheapest one. Emphasize automation and savings.
+Updated Apparel Specific Dispatch Overview page:
+Suggested Image Concept: Mockup of a dispatch/planning dashboard tailored for apparel. Show columns or cards with order details including apparel-specific info like 'Pre-treatment', 'Print Areas', 'Stitches'.
+Self Serve DTG Integration for Brother, Kornit, Aeoon Machines:
+Suggested Image Concept: Icons representing DTG machines (Brother, Kornit, Aeoon - generic if needed) connecting to the GelatoConnect platform via a simple setup interface/wizard. Emphasize speed and ease of integration.
+Just in Time Apparel Workflow:
+Suggested Image Concept: A visual flow diagram showing the JIT process: SKU tagging -> Stock check -> Supplier order tracking (with ETA) -> Job ticket printing upon stock arrival -> Production. Highlight coordination and visibility.
+Action: For each feature listed above, ensure an <img> placeholder tag is added in its section in the HTML, ready for a generated image URL. Use descriptive alt text (e.g., <img src="#" alt="Workflow Builder visual interface">).
+
+(Note: Use the suggested concepts to guide image generation if you have a tool, or for manual creation. Remember the Dropbox/Google Drive links might need replacing with direct image URLs or generated images too.)
+
+Review and Refine Text:
+
+Read through all text (introduction, feature headings, descriptions, benefits) on the page.
+Clarity & Conciseness: Ensure the language is easy to understand, avoids jargon where possible, and gets straight to the point. Adapt descriptions for web readability.
+Tone: Maintain a professional, innovative, and customer-focused tone consistent with the Gelato brand.
+Impact: Check that benefits are clearly articulated and compelling. Ensure benefit lists are formatted cleanly (e.g., each benefit as a separate list item).
+Consistency: Ensure consistent terminology and formatting throughout the page.
+Proofread: Correct any spelling or grammatical errors.
+Check Calls to Action (CTAs): Review any CTAs on the page. Ensure they are relevant (e.g., "Learn More", "Contact Sales"). Update or remove as necessary.
+
+Final Layout Check: Briefly verify that the overall page layout looks balanced and visually appealing with the added content and image placeholders/images. Check image alignment and text flow.

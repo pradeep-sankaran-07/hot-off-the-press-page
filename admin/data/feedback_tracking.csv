@@ -1,0 +1,16 @@
+timestamp,interaction_type,feature_id,feature_name,category,name,email,details,upvote_count
+2025-04-15T09:30:00Z,upvote,customer-connectors,Flexible Order Intake,Growth,John Smith,john.smith@example.com,,3
+2025-04-15T10:15:00Z,upvote,gelato-hq,More Pre-Integrated Brands,Growth,Emma Johnson,emma.j@example.com,,5
+2025-04-15T11:45:00Z,early_access,apparel-dtg,Apparel DTG Integration,Growth,Michael Williams,mwilliams@printco.com,Looking to integrate with our Brother GTX machines,0
+2025-04-16T08:20:00Z,upvote,workflow-builder,Best-In-Class Workflow Builder,Efficiency,Sarah Johnson,sarah@exakta.com,,7
+2025-04-16T09:10:00Z,feedback,next-gen-imposition,Next-Gen Imposition Engine,Efficiency,Robert Chen,robert@printpost.com,Would love to see integration with our existing template library,2
+2025-04-16T14:30:00Z,early_access,ai-estimator,Powerful AI-Estimator,Efficiency,David Miller,david@tidymerch.com,Very interested in testing this with our custom pricing models,0
+2025-04-17T10:25:00Z,upvote,cost-optimization,Intelligent Shipping Cost Optimizer,Efficiency,Jennifer Lopez,j.lopez@bennett.com,,4
+2025-04-17T13:40:00Z,feedback,aggregated-packaging,Package aggregator,Efficiency,Thomas Wilson,thomas@uyr.com,Need this to work with our custom box sizes,1
+2025-04-18T09:05:00Z,early_access,cost-management,Shipping Cost Management Tools,Control,Emily Davis,emily@xpress.com,Interested in setting up for our enterprise clients,0
+2025-04-18T11:30:00Z,upvote,machine-integrations,Automated Paper Stock Consumption,Control,James Wright,james@oschatz.de,,3
+2025-04-19T14:15:00Z,feedback,accounting-integrations,Accounting Software Integrations,Control,Maria Garcia,maria@printexample.com,Would love to see QuickBooks integration as a priority,1
+2025-04-20T08:45:00Z,feedback,,Automated Integration Testing,Other,Chris Taylor,chris@digitalprint.com,Would like to see a feature for automated testing of integrations,0
+2025-04-20T10:20:00Z,upvote,ai-mis,AI-Powered MIS System,Beyond Q2,Alex Johnson,alex@futureprintshop.com,,6
+2025-04-21T09:15:00Z,early_access,direct-mail-packaging,Direct Mail Packaging and Labels,Beyond Q2,Lisa Brown,lisa@mailexpert.com,Very interested in the direct mail capabilities,0
+2025-04-22T11:00:00Z,feedback,co2-tracking,End-to-End CO2 Tracking,Beyond Q2,Paul Green,paul@ecosustain.org,Would like to see integration with our carbon offsetting program,2

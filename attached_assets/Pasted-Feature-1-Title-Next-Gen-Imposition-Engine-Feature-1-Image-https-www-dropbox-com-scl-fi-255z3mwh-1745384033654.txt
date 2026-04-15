@@ -1,0 +1,176 @@
+Feature 1 Title:	Next Gen Imposition Engine
+Feature 1 Image:	https://www.dropbox.com/scl/fi/255z3mwhlbfgekdgamb9m/NextGen-Imposition-Editor?rlkey=e46hsi3r0yzcv39gq6mw5g16m&st=3crd0nht&dl=0
+Feature 1 Description:	"Our revolutionary Next Gen Imposition Engine combines intelligent automation with unmatched flexibility to streamline your print production workflow. With AI-powered template generation and live PDF previews, you'll eliminate costly errors while significantly reducing setup time.
+
+Designed for users of all skill levels, this intuitive solution offers both simple and advanced modes, complete with ready-to-use templates for popular products and equipment. The engine's automated validations and advanced preflight controls ensure precise bleed, trim, and gutter settings every time.
+
+With native JDF/JMF support and seamless Workflow Builder integration, the Next Gen Imposition Engine will become the cornerstone of your modernized print production process.
+
+Support for complex imposition types where we group products of different types on a single sheet to maximise efficiency. (eg Gang and dutch imposition)"
+Feature 1 - Key Benefits:	"Easy to use editor with full capabilities
+Ready to use templates for most popular products and machines 
+AI-powered imposition template generation
+Support for data based inputs (eg xml) instead of document based to create imposition
+Live preview of plate-ready PDF
+End to end JDF/JMF native support for live tracking of events and for standardisation of the printing processes"
+Feature 1 - Customer Logos:	https://exakta.se/start https://espcolour.co.uk/ 
+Feature 2 Title:	Workflow Builder 
+Feature 2 Image:	
+Feature 2 Description:	"Workflow Builder is the engine behind true production agility. Built within Gelato Connect’s Workflow Module, this intelligent tool gives you complete control over how every order is produced—automatically, accurately, and at scale.
+
+Whether you’re processing a simple poster or a multi-part book, Workflow Builder adapts to your products and defines the exact path each order should take through your facility. From preflighting files to batching logic, conditional flows, and seamless SFTP uploads—every step is orchestrated through a flexible visual interface.
+
+Workflow Builder natively integrates with procurement and logistics. When an order requires a purchased component, it automatically deducts from inventory, keeping your materials in sync with your production.
+
+More than just automation—Workflow Builder enables a fully connected, error-resistant production ecosystem."
+Feature 2 - Key Benefits:	"Visual Workflow Automation
+Preflight & Batching Logic
+Conditional Flows
+Procurement & Logistics Integration
+Error Reduction
+Scalable Production
+AI-powered workflow templates generation"
+Feature 3 Title:	Aggregated packages
+Feature 3 Image:	Screenshot 2025-04-11 at 15.05.44.png
+Feature 3 Description:	The Aggregated Packages feature lets you group multiple smaller packages into a single, larger shipment—reducing the number of individual shipments you need to send. This helps you lower shipping costs, streamline logistics, and simplify your daily operations
+Feature 3 - Key Benefits:	"Original shipping methods are preserved, ensuring routing accuracy and compliance.
+Customer-level aggregation control allows selective enablement for recipients who accept bulk shipments.
+Automatic express handling ensures that if any item in the group requires express delivery, the entire shipment is escalated accordingly.
+Configurable box dimensions can be predefined or adjusted per shipment to match real-world packaging needs.
+Manual box packing remains supported, giving operators the freedom to optimize box assignments based on cost and delivery speed."
+Feature 3 - Customer Logos:	
+Feature 4 Title:	Packaging alerts configuration with previews
+Feature 4 Image:	
+Feature 4 Description:	Packaging Alerts let you set up packaging checks through a flexible, easy-to-use interface—no engineering help needed. You can create, enable, or adjust checks based on product, customer, shipping method, and more. With built-in filters, permissions, and preview options, you stay in control of how and when checks are applied.
+Feature 4 - Key Benefits:	"Increased Flexibility: You can define and adjust packaging alerts based on product, customer, shipping method, and more—no code changes needed.
+Improved Accuracy: Detailed configuration of scan, confirm, and weight checks ensures every package meets quality and shipment requirements before dispatch.
+Streamlined Onboarding: Supports rapid setup by reducing manual configuration or engineering dependencies.
+Enhanced UI & Usability: Tooltips, updated filter labels, and clearer workflows improve the user experience and reduce errors at the packaging station.
+"
+Feature 4 - Customer Logos:	
+Feature 5 Title:	Real-Time Splitting and Partial Shipments
+Feature 5 Image:	Split package.png
+Feature 5 Description:	The Manual Package Splitting and Label Overrides feature gives you the flexibility to handle real-world packaging exceptions that automation can’t predict. While the system still bundles packages automatically by default, you can manually split packages, create extra shipping labels, and ensure packing slips reflect exactly what’s being shipped—even for partial orders or unique configurations
+Feature 5 - Key Benefits:	"Greater flexibility at the packaging station to manage edge cases like oversized items, partial shipments, or unexpected label needs.
+Accurate packing slips that reflect the true contents of manually split packages.
+Seamless creation of new labels
+Controlled access via user roles, ensuring that only authorized personnel can perform overrides.
+Preserved automation by default, reducing operational risk while allowing exceptions when necessary.
+
+"
+Feature 5 - Customer Logos:	
+Feature 6 Title:	Machine Integrations for Paper Stock Consumption
+Feature 6 Image:	
+Feature 6 Description:	The machine integration feature enables automatic tracking and deduction of paper stock by capturing real-time consumption data directly from production machines. It listens to machine job events (Machine API) and updates inventory levels in GelatoConnect Procurement (GCP) accordingly—eliminating the need for manual stock adjustments. This ensures accurate, real-time visibility into substrate usage and supports more reliable procurement and reordering decisions. The feature is designed for flexibility and scalability, functioning across various machine types (with API) and partner systems.
+Feature 6 - Key Benefits:	"Accurate, real-time stock updates
+Eliminates manual data entry
+Improves inventory visibility and control
+Reduces risk of stockouts and overstocking
+Enables smarter procurement decisions"
+Feature 6 - Customer Logos:	https://gsbdigital.com/
+Feature 7 Title:	Accounting Software Integrations
+Feature 7 Image:	
+Feature 7 Description:	Accounting integration enables seamless synchronization between procurement workflows and external accounting systems. When a purchase order is created or an invoice is uploaded within GCP, the corresponding records are automatically generated in the connected accounting software. This eliminates the need for manual data entry, reduces errors, and accelerates financial processing
+Feature 7 - Key Benefits:	"Streamlines procurement-to-accounting workflows
+Reduces operational overhead through automation
+Minimizes risk of manual errors and duplication
+Scales efficiently with growing order and invoice volumes"
+Feature 7 - Customer Logos:	https://www.hudsonprinting.com/
+Feature 8 Title:	Accelerate availability of integrations with GCP suppliers
+Feature 8 Image:	
+Feature 8 Description:	GCP is expanding its supplier network by integrating directly with top-tier apparel suppliers across Europe and the USA. This integration will provide apparel customers with access to a diverse catalog of blank garments from multiple high-quality sources. Real-time visibility into supplier inventory, automated stock replenishment, and live order status with tracking ensure a seamless procurement experience. By standardizing integrations through robust APIs / FTP, the platform unlocks faster time-to-market for customers and simplifies multi-supplier operations.
+Feature 8 - Key Benefits:	"Access to a wide selection of blank apparel from trusted suppliers
+Real-time stock visibility for confident purchasing decisions
+Automated replenishment to prevent stockouts
+Faster fulfillment with live order tracking and status updates
+Enhanced flexibility through multiple supplier options in one interface"
+Feature 8 - Customer Logos:	
+Feature 9 Title:	End-to-End Cost Management Tools (GCL)
+Feature 9 Image:	
+Feature 9 Description:	Take full control of your shipping costs with flexible markup tools, detailed cost reporting, and clear visibility into your negotiated rate cards with Gelato. You can set custom pricing rules for your own operations or your customers, review cost reports anytime, and use your rate cards as a source of truth for real-time shipping quotations — reducing discrepancies and improving invoice accuracy.
+Feature 9 - Key Benefits:	"Apply custom markups to make Logistics a revenue opportunity
+
+Access clear reports to track spend and profitability
+
+See your agreed rate cards, anytime
+
+Ensure accurate per-package quotes and reduce invoice errors
+
+Make confident pricing decisions based on full cost visibility"
+Feature 9 - Customer Logos:	
+Feature 10 Title:	Self-Serve Carrier Setup Tools (GCL)
+Feature 10 Image:	
+Feature 10 Description:	Use your own carrier accounts, upload your credentials directly, and control which carriers are available to you and your customers — all from one place. Whether you want to fully manage your shipping setup or just fine-tune access, GCL will make it simple and fully self-serve.
+Feature 10 - Key Benefits:	"Use your own carrier accounts with ease
+Enable or disable carriers at any time
+Give your customers full or limited access to specific carriers
+Simplify onboarding with carrier credential uploads
+Maintain autonomy over your logistics stack"
+Feature 10 - Customer Logos:	
+Feature 11 Title:	Cost Optimisation per Package (GCL)
+Feature 11 Image:	
+Feature 11 Description:	Let Gelato’s improved smart cost algorithm automatically choose the most cost-efficient shipping option for every package you send. It reviews your specific needs in real time and makes intelligent routing decisions — so you save money without lifting a finger.
+Feature 11 - Key Benefits:	"Automatically reduce shipping costs per package
+Avoid overpaying with smarter decision-making
+Eliminate manual guesswork from shipping selection
+Scale confidently with cost-efficient logistics
+Improve margins while maintaining reliable delivery"
+Feature 11 - Customer Logos:	
+Feature 12 Title:	Connectors Interface for Order Intake
+Feature 12 Image:	https://drive.google.com/file/d/1zWYyZKfemC37jyLBv8b4EfuQn1u56Yqj/view?usp=sharing
+Feature 12 Description:	"Managing multiple order intake methods doesn’t need to be complex. With GelatoConnect’s Connectors Interface, PSPs can easily view, compare, and configure the optimal order ingestion methods for their business and customers - all in one place.
+Whether you’re integrating via API, FTP, CSV, manual storefronts, or through platforms like Shopify, Etsy, WooCommerce, Infigo, and Pressero, this interface helps you discover and activate the best solution with clarity and confidence.
+We’re also launching a new, customer-agnostic API connector, allowing PSPs to submit all customer orders through a single API endpoint, eliminating the need for different credentials and URLs per customer.
+On top of that, we’re exposing direct brand integrations (e.g. Redbubble, Cloudprinter) that can now be leveraged by any PSP using GelatoConnect.
+"
+Feature 12 - Key Benefits:	"Compare and choose the best connector for your needs across API, FTP, storefronts, CSV, and more
+Use a single API endpoint for all customer orders—no more per-customer configurations
+Unlock powerful brand integrations (like Redbubble and Cloudprinter) through GelatoConnect"
+Feature 12 - Customer Logos:	
+Feature 13 Title:	Gelato Headquarters (HQ)
+Feature 13 Image:	https://drive.google.com/file/d/1eGuWB9u22jjkIagdozORegmrxeXj4Igx/view?usp=sharing
+Feature 13 Description:	"Gelato Headquarters (HQ) is a powerful command center for brands that transforms how you manage your global print network. With HQ, you gain complete visibility and control over every order across your entire printer network—all within a single, intuitive interface.
+Monitor real-time dispatch performance metrics, track order statuses from creation to delivery, and instantly resolve customer service issues without endless email chains or phone calls. HQ gives you the power to change shipping addresses, modify shipping methods, and place reorders with just a few clicks.
+The performance dashboard provides at-a-glance insights into each printer's dispatch performance, allowing you to make data-driven decisions about your print network. Debug order issues quickly with comprehensive request and postback logs that reveal exactly what happened at every step of the fulfillment process.
+Designed specifically for brands who work with multiple print partners, Gelato HQ dramatically reduces operational overhead while providing the transparency you need to ensure consistent quality and timely delivery."
+Feature 13 - Key Benefits:	"Complete network visibility - Monitor all orders across every printer from a single dashboard
+Performance metrics - Track dispatch on-time rates and identify production bottlenecks
+Powerful order management - Change shipping addresses, methods, and place reorders instantly
+Seamless API integration - Connect with your existing systems for automated order management
+Automated notifications - Get alerts when orders breach SLAs or encounter production issues
+Global scalability - Easily expand to new regions by adding GelatoConnect PSPs in minutes instead of months"
+Feature 13 - Customer Logos:	
+Feature 14 Title:	AI-Estimator
+Feature 14 Image:	https://drive.google.com/file/d/1H1UElWMk9JrBwZNQM_PYEfdpGa3mstEY/view?usp=drive_link
+Feature 14 Description:	AI-Estimator is a smart estimation engine designed to instantly generate accurate job quotes using agentic AI and historical production data. Just enter job details, and the AI fills in missing info, compares production options, and suggests optimized pricing using real-time data and business rules.
+Feature 14 - Key Benefits:	"⚡ Create quotes in under 2 minutes
+🤖 AI-powered recommendations based on data
+📊 Track & increase win rates and margins"
+Feature 14 - Customer Logos:	https://espcolour.co.uk/
+Feature 15 Title:	Updated Apparel Specific Dispatch Overview page
+Feature 15 Image:	
+Feature 15 Description:	Dispatch overview screen is the page where you and your operators plan the day and upcoming days. The page provies a complete overview of the orders to dispatch, filtered by the status or the job, the products in the jobs. The new view gives your team the apparel specific information such as garment pre-treatment needs, number of print areas, number of stitches and more.
+Feature 15 - Key Benefits:	"- Accurately forecast production capacity based on apparel specific parameters
+- Increased dispatch on time thanks to better planning
+- Less time spent by operators planning for jobs for the day / week"
+Feature 15 - Customer Logos:	https://www.tidymerch.com/ https://www.pressup.it/
+Feature 16 Title:	Self Serve DTG Integration for Brother, Kornit, Aeoon Machines
+Feature 16 Image:	
+Feature 16 Description:	A self-service setup flow that allows PSPs to connect Brother, Kornit, and Aeoon DTG machines directly to GelatoConnect. No engineering needed — partners can configure machines, validate settings, and begin fulfilling DTG orders in hours, not days.
+Feature 16 - Key Benefits:	"⚙️ Fast onboarding with zero dev support
+🧵 Support for leading DTG machine brands
+🚀 Go live with GelatoConnect in hours
+🔁 Scales across multiple machines/sites"
+Feature 16 - Customer Logos:	https://www.tidymerch.com/ https://www.pressup.it/ https://kokolo.com/
+Feature 17 Title:	Just in Time Apparel Workflow
+Feature 17 Image:	
+Feature 17 Description:	"Our Just-in-Time (JIT) Apparel Workflow is designed to streamline procurement and production of JIT SKUs across all fulfillment partners. By improving SKU visibility, procurement tracking, and fulfillment coordination, PSPs can now confidently handle JIT orders without delays or manual interventions.
+
+From smart SKU tagging and stock-aware job tickets to supplier integration and automated order tracking, this end-to-end solution ensures that critical items arrive on time and are matched to the correct production jobs. Real-time visibility of ETA and order status minimizes disruption, reduces manual work, and keeps production lines moving.
+
+Whether you’re operating a high-volume DTG shop or managing hybrid replenishment and JIT flows, this workflow brings the speed and structure needed to scale reliably."
+Feature 17 - Key Benefits:	"🧠 Clear SKU categorization for JIT vs On-Site items
+🚚 Real-time procurement status and ETA tracking
+📄 Smart job tickets print only when stock is confirmed
+💡 Minimized downtime from missing or unclear stock info"
+Feature 17 - Customer Logos:	https://www.tidymerch.com/

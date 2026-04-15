@@ -1,0 +1,58 @@
+Here are the first 3 feature sections for the page:
+
+---
+
+🟦 Feature 1  
+Title: Add new customers & products faster with AI  
+Tagline: Import thousands of product variants in minutes  
+Description:  
+This AI-powered tool enables fast creation or updates to the product catalog you support for your customers. It dramatically simplifies onboarding or expanding product offerings. Thousands of variants can be created in minutes.
+
+Image: https://drive.google.com/uc?export=view&id=1XxUxEAUSkpSqqI3o4n0gij1uL-p_Ygt_  
+How to use it (collapsible):
+1. Go to Product Models in GelatoConnect.  
+2. Use AI to generate attributes based on product specs.  
+3. Apply changes in bulk.  
+4. Save and publish instantly.  
+Help article: https://connect-support.gelato.com/en/articles/10455398-gelatoconnect-workflow-onboarding-guide-full#h_42f3b1646b  
+Customer logos: None
+
+---
+
+🟦 Feature 2  
+Title: Pick and pack stock items  
+Tagline: Automate fulfillment for stockable products  
+Description:  
+This enables seamless fulfillment of both printed and stocked items through tight integrations between Procurement and Logistics. It automates workflows, reduces errors, and supports barcode scanning and label automation.
+
+Image: https://drive.google.com/uc?export=view&id=1h32OEoJDFrwJGHAljqtJPAKeyILYOF21  
+How to use it (collapsible):  
+1. Set up a product in Product Models  
+2. Create a workflow (Job Ticket + Stock Reserve)  
+3. Add products to inventory  
+4. Orders appear in Dispatch overview  
+5. Operators pick and scan items  
+6. Inventory auto-consumed  
+Help article: https://connect-support.gelato.com/en/articles/10599513-how-to-fulfill-stock-items-pick-and-pack  
+Logos:  
+- https://www.tidymerch.com/wp-content/uploads/2024/03/tidy-merch-6.png  
+- https://exakta.se/hs-fs/hubfs/exakta%20-%20horizontal-1.png?width=1386&height=290&name=exakta%20-%20horizontal-1.png
+
+---
+
+🟦 Feature 3  
+Title: Production Status tracker  
+Tagline: Real-time visibility from order to dispatch  
+Description:  
+Track every job in real-time. Operators scan barcodes from mobile devices, giving managers live status visibility across the floor and faster intervention when needed.
+
+Image: https://drive.google.com/uc?export=view&id=1TFCd2wBdiSAMl5RR36L8KmX9XxQm4ZG7  
+How to use it (collapsible):  
+1. Order appears in Production Status Tracker  
+2. Operators scan job/barcode  
+3. Alerts are triggered if action is needed  
+4. Progress visible on dashboard  
+Help article: https://connect-support.gelato.com/en/articles/10456508-monitor-production-status-to-handle-exceptions-and-make-data-driven-decisions-with-gelatoconnect-workflow#h_9a7b690634  
+Logos:  
+- https://www.hudsonprinting.com/wp-content/uploads/2022/05/hudson-logo.png  
+- https://www.bennettgraphics.com/wp-content/uploads/2015/07/bennett-graphic-logo.png

@@ -1,0 +1,113 @@
+Feature 2 Title:,Imposition: Adaptive Templates
+Feature 2 Description:,"The Gelato Imposition Editor is a next-generation, AI-assisted imposition tool purpose-built for print service providers and production managers who demand speed, accuracy, and adaptability in their prepress workflows.
+
+At its core, the Imposition Editor transforms a traditionally complex and error-prone process into a guided, intelligent, and scalable experience—enabling users to create powerful imposition templates in minutes, not hours."
+Feature 2 - Key Benefits:,"✅ Guided Setup Tailored to Real-World Production
+Begin with a step-by-step wizard that understands your product type, print process, and post-production needs—from cut & stack to duplex printing and packaging. Alternatively, we can import these values from our system and let you confirm and proceed with the next steps.
+
+Define your substrate, bleed, gutter, flip type, and whether additional sheets (info page, setup, or batch sheets) are needed—before entering the editor.
+
+🧠 AI-Powered Template Recommendations
+Based on the inputs you provide, the tool intelligently recommends the most suitable Gelato standard template using AI.
+
+Preview templates instantly, and confidently select the layout that best matches your product and production flow.
+
+🛠️ Flexible, No-Code Design
+One click feature to add imposition type, registration marks, trim marks etc. Reusable components, and support for text, barcodes, datamatrix, images, and conditional logic.
+
+Use variables and dynamic expressions to personalize layouts and drive large-scale automation.
+
+📦 Integrated With Your Workflow
+Tightly connected to Gelato's order workflows and print systems.
+
+Variables such as job quantity, dispatch date, and print sheet size flow automatically into your imposition logic—ensuring end-to-end automation.
+
+Templates can be saved by product category (e.g., calendar, mugs, apparel) and reused or scaled globally."
+Feature 3 Title:,Workflow Builder: Smart Production Paths
+Feature 3 Description:,"Introducing Production Paths, your new unified production configuration system that's set to revolutionize how you manage print jobs within your Workflow Builder. Say goodbye to manual headaches and hello to intelligent automation that keeps your operations running smoothly, even when the unexpected happens.
+
+With Production Paths, you'll effortlessly handle machine breakdowns and capacity changes directly within your familiar Workflow Builder environment, without missing a beat. This intuitive system dynamically routes jobs across available machines, automatically adjusts imposition templates, and ensures flawless production tracking. Gone are the days of tedious manual workflow duplication, configuration inconsistencies, and operator confusion."
+Feature 3 - Key Benefits:,"Production Paths simplifies your life and powers up your print operations by bringing intelligence and flexibility to your workflow:
+
+🧠 Smart Setup, Zero Guesswork
+Use pre-validated path sets instead of selecting individual machines. No more worrying about compatibility—just choose the right path and go.
+
+🔁 Uninterrupted Output
+If a press fails, your job doesn’t. With automatic failover, jobs reroute instantly to the next available compatible machine—no manual steps needed.
+
+✅ Built-In Quality Control
+Each path is a fully validated configuration across pre-production, print, and finishing—cutting errors and rework from the start.
+
+👀 Everyone’s in the Know
+Operators see exactly what machine to use, and managers gain real-time visibility into equipment availability and configurations—all updated live through Production Paths.
+
+📐 One Template, Infinite Flexibility
+Your imposition templates auto-adjust to each path's equipment—no need to manage multiple versions for different machines.
+
+It’s not just a new feature—it’s a smarter way to run your production, with fewer mistakes, faster setups, and a whole lot less stress."
+Feature 4 Title:,Powerful AI-Estimator
+Feature 4 Description:,"AI-Estimator is a smart estimation engine already in beta that instantly generates accurate job quotes using AI agents and your data. Just enter job details, and the AI fills in missing info, compares production options, and suggests optimized pricing. It will get faster and smarter in the July-August beta (reach out if you’d like to join—limited to signed GelatoConnect customers). From Q3, it will also handle multi-product and RFQ/file-based quotes in seconds and connect to the full GelatoConnect MIS. You can embed it on your PSP’s website for real-time quotes to customers, driving growth, with full API access."
+Feature 4 - Key Benefits:,"Cut down admin costs in sales & estimation by 50%
+Increase quote accuracy with AI recommendations
+Improve win rates with fast responses & optimized pricing"
+Feature 5 Title:,AI-Powered MIS
+Feature 5 Description:,"Go beyond traditional print management with a full suite of AI-driven MIS capabilities within GelatoConnect. With this, you can finally manage both your quote-based and SKU-based jobs within a single, efficient platform."
+Feature 5 - Key Benefits:,"• Cut down administrative costs by up to 50%
+• Improve profitability through a digital workforce of AI agents
+• Unlock deeper, end-to-end operational intelligence"
+Feature 5 - Customer Logos:,total 10 logos (all beta customers)
+Feature 6 Title:,Logistics Pricing & Billing Automation
+Feature 6 Description:,"A new, improved system in Gelato Connect Logistics (GCL) that ensures 100% accurate shipping costs by aligning your charges with real carrier contracts, rate APIs, and invoices — down to the last surcharge and packaging rule."
+Feature 6 - Key Benefits:,"The Logistics Pricing and Billing Automation initiative ensures that every charge you see reflects the exact costs provided by the carrier — including base rates, surcharges, discounts, and dimensional weight. This means greater transparency, fewer billing surprises, and full confidence that your logistics costs are fair and accurate.
+
+It also helps protect your business financially. With accurate costs and faster, weekly invoicing, you can optimize your cash flow. Our improved packaging logic ensures you’re only charged for what’s necessary, with correct dimensional weight and smart bundling of multi-product shipments.
+
+Finally, this feature supports a more reliable and efficient logistics experience — giving you clearer cost breakdowns, smarter tooling, and greater control over your shipping decisions. Laying the foundation for you to make the smartest decisions with the help of AI"
+Feature 7 Title:,Enhanced Troubleshooting
+Feature 7 Description:,"Order management is getting a major upgrade with a redesigned Manage Orders interface that consolidates everything you need into one streamlined view. From product configurations and design files to print jobs and workflow tracking - every detail is now just a click away in the all-new Order Details Page.
+
+Quickly identify orders requiring attention using expanded filters, and take action instantly with new inline controls - no more jumping between tabs or tools.
+
+And now, with AI-powered troubleshooting agents, you can resolve order issues smarter and faster. These agents analyse errors and provide intelligent recommendations - transforming your workflow from reactive to proactive."
+Feature 7 - Key Benefits:,"🧭 Smarter Search & Filtering: Easily locate problematic orders with expanded filters.
+
+🧩 Unified Order View: Access all product, print, design, and workflow info in one comprehensive page - no more jumping between tabs.
+
+🔧 Inline Actions for Faster Fixes: Perform key actions directly from the order page.
+
+🤖 AI-Powered Troubleshooting Agents: Let AI diagnose and fix issues - minimising delays and reducing manual resolution time.
+
+📊 Proactive Issue Detection: Be alerted about potential order risks before they impact your customer."
+Feature 8 Title:,More Pre-Integrated Global Brands
+Feature 8 Image:,https://drive.google.com/file/d/1yuDuQYlUdyPdpuGwalv60o8bQRE4Hw2X/view?usp=sharing
+Feature 8 Description:,"Expand your business with instant access to more top-tier global print brands - now seamlessly integrated into GelatoConnect.
+
+Through our Gelato Headquarters (HQ) platform, brands can onboard directly into the GelatoConnect ecosystem, making it easier for you to fulfill orders on their behalf - or discover new partnerships and revenue streams.
+
+These integrations aren’t just about connectivity - they’re about control. Brands can add new PSPs, monitor order flow in real time, and manage their production networks with precision. For PSPs, that means less overhead, faster onboarding, and more trusted volume - right out of the box."
+Feature 8 - Key Benefits:,"🌍 Easy Access to Global Brands - Instantly tap into brand demand and grow your print volume.
+
+⚙️ Plug & Play Integrations - Get up and running with new brand partners in days, not months - no custom development required.
+
+🔁 No Manual Order Intake - Orders from brands are automatically created in your GelatoConnect workflow - ready for production."
+Feature 9 Title:,Production Status Tracker: Intelligent Job Movement With Operator's Console
+Feature 9 Image:,will update with Figma by Tuesday - pending on Jesse
+Feature 9 Description:,"Production Station and Tracker v2  is a complete overhaul of GelatoConnect’s floor operations interface, built to address prior adoption gaps and empower operators with clarity, control, and confidence. This version introduces:
+
+Clear job priority visibility
+
+Machine and material assignments
+
+Embedded action buttons
+
+Smart filtering and search tools
+
+Scalable performance and a mobile-responsive interface"
+Feature 9 - Key Benefits:,"Increased Clarity & Efficiency: Operators can instantly identify what job to produce next, on which machine, and with which material—significantly reducing confusion and downtime on the floor. 
+
+Actionable Workflows: Users can take direct actions (e.g., print job ticket, send to machine) from the interface, streamlining operations and minimizing manual steps.
+
+Powerful Filtering & Search: Advanced filtering by machine, substrate, job ID, and more ensures high-volume teams can quickly find relevant tasks without overload or delays.
+
+
+"

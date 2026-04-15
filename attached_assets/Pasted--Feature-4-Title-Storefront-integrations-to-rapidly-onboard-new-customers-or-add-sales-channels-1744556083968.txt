@@ -1,0 +1,68 @@
+🟦 Feature 4  
+Title: Storefront integrations to rapidly onboard new customers or add sales channels  
+Tagline: Connect Shopify, Etsy, Infigo, and more in minutes  
+Description:  
+Customers’ storefronts can now be integrated with GelatoConnect to send orders and receive updates. No engineering effort needed.
+
+Image: https://drive.google.com/uc?export=view&id=1fY3t5G8066cimM2GaAPo0JSsEnFmduDU  
+How to use it:
+1. Create a customer  
+2. Activate storefronts from the interface  
+3. Orders flow in and update back to the store  
+Help article: https://connect-support.gelato.com/en/articles/10455398-gelatoconnect-workflow-onboarding-guide-full#h_cc8051d6e6  
+Logos:  
+- https://www.printpost.co.uk/wp-content/themes/printpost_theme/images/logo-main.png  
+- https://www.oschatz.de/img/OVM_logo2020_02@2x.png
+
+---
+
+🟦 Feature 5  
+Title: Ready-to-go customer integrations  
+Tagline: Launch major brand partnerships in minutes  
+Description:  
+Pre-built integrations with major print brands like Cloudprinter. Instantly access 100k+ products and workflows, no manual config needed.
+
+Image: https://drive.google.com/uc?export=view&id=1Cl79TpSv66OnfGN0sFMY9uPcpfKxFJ0l  
+How to use it:
+1. Set up API (preset)  
+2. Go to Product Models → Add from Customer  
+3. Select brand (e.g. Cloudprinter)  
+4. Set up workflows and fulfill  
+Help article: https://connect-support.gelato.com/en/articles/10442303-integrating-gelatoconnect-with-cloudprinter  
+Logo: https://quantumgroup.com/hs-fs/hubfs/QG-Logo-Rev.png?width=450&height=156&name=QG-Logo-Rev.png
+
+---
+
+🟦 Feature 6  
+Title: Order routing  
+Tagline: Send and receive jobs across facilities  
+Description:  
+Route jobs to/from other PSPs with automated rules. Balance capacity, expand reach, and track everything from your dashboard.
+
+Image: https://drive.google.com/uc?export=view&id=1VMZy-6ptE1r2NukQiwg_KelNcDm8Mhtf  
+How to use it:
+1. Identify PSPs to connect with  
+2. Create connection in GelatoConnect  
+3. Set rules to send orders  
+4. Orders auto-routed and tracked  
+Note: In beta – contact for access  
+Logos:  
+- https://espcolour.co.uk/wp-content/themes/esp/assets/img/core/esp-colour.svg  
+- https://www.printpost.co.uk/wp-content/themes/printpost_theme/images/logo-main.png
+
+---
+
+🟦 Feature 7  
+Title: Customer Shipping Markups  
+Tagline: Boost profits through smarter shipping rates  
+Description:  
+Add customer-specific markups on top of GelatoConnect logistics rates. Integrated with Shopify, Etsy, and Pressero storefronts.
+
+Image: https://drive.google.com/uc?export=view&id=1wHbHsOt_wCwM-gcBmDtraxMR9qvLV5ly  
+How to use it:
+1. Go to Logistics  
+2. Define markup rules  
+3. Assign to customers  
+4. Monitor margin in real time  
+Help article: https://connect-support.gelato.com/en/articles/11027939-customer-shipping-markups-in-gelato-connect-logistics  
+Logo: https://gsbdigital.com/wp-content/uploads/2018/06/GSB_DigitalLogo-2015-300x44.png
